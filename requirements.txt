@@ -8,4 +8,4 @@ Flask-Limiter==4.1.1
 paste==3.10.1
 waitress==3.0.2
 email-validator==2.3.0
-pyotp==2.12.1
+pyotp==2.12.2
